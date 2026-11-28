@@ -1,10 +1,12 @@
-# Cataract Gorge in 3D
+# Fly up Cataract Gorge in 3D
 
-Cataract Gorge and the Launceston streets beside it, a kilometre round, built in 3D from open data in [Plotlay](https://www.getplotlay.com)'s Any place in 3D, and exported as GeoJSON, GLB and 3D Tiles. **Live version, with the flight up the gorge:** [getplotlay.com/showcase/launceston-gorge-3d](https://www.getplotlay.com/showcase/launceston-gorge-3d/)
+A line drawn up the South Esk River in Launceston, from Kings Bridge through Cataract Gorge to the First Basin, then flown in [Plotlay](https://www.getplotlay.com)'s 3D view with Fly along, 45 m over the water. The place round it, a kilometre round, is built from open data with Any place in 3D and exported as GeoJSON, GLB and 3D Tiles. **Live version, with the video:** [getplotlay.com/showcase/launceston-gorge-3d](https://www.getplotlay.com/showcase/launceston-gorge-3d/)
 
-![Looking up Cataract Gorge in Plotlay's 3D view](visuals/hero_16x9.jpg)
+| The route drawn on the map | The launch |
+|---|---|
+| ![The Line tool's red line up the South Esk with Start and End pins](visuals/route_drawn.jpg) | ![Plotlay's 3D view taking off from Kings Bridge over the water](visuals/route_launch.jpg) |
 
-**1,564 buildings and 3,105 trees on the shape of the ground, built in 1.5 s** (median of 7 runs on the live app, 1.4 to 1.7 s).
+**1.9 km of river drawn with the Line tool, a pin at each end, then flown at 45 m.** The place: 1,564 buildings and 3,105 trees on the shape of the ground. Building it took 1.5 s on the live app (median of 7 runs, 1.4 to 1.7 s).
 
 [![Open in Plotlay](https://img.shields.io/badge/Open_in-Plotlay-1d4f91)](https://app.plotlay.io/?example=launceston-gorge-3d&as=client)
 
@@ -15,8 +17,9 @@ Cataract Gorge and the Launceston streets beside it, a kilometre round, built in
 | [`data/Cataract-Gorge-Launceston-buildings.geojson`](data/Cataract-Gorge-Launceston-buildings.geojson) | Every building's outline with `height_m`, where the height came from and `ground_m`, and the trees as points (1.1 MB) |
 | [`data/Cataract-Gorge-Launceston-city.glb`](data/Cataract-Gorge-Launceston-city.glb) | One glTF binary model: buildings with windows, trees and the ground (17.9 MB) |
 | [`data/Cataract-Gorge-Launceston-3d-tiles.zip`](data/Cataract-Gorge-Launceston-3d-tiles.zip) | A 3D Tiles 1.1 tileset placed on the earth (unzip, open `tileset.json` in CesiumJS, ArcGIS or Unreal) (42.8 MB) |
+| [`data/route.geojson`](data/route.geojson) | The drawn route up the South Esk and its Start and End pins |
 | [`data/timings.json`](data/timings.json) | The build times measured on the live app |
-| [`visuals/`](visuals) | The picture above, the place in four looks, and Fly along up the South Esk into the gorge (`flight_16x9.mp4`) |
+| [`visuals/`](visuals) | The route drawn and the launch, the place in four looks, a picture up the gorge, and the video: the route drawn, then flown (`gorge_1x1.mp4`) |
 
 ## Read it carefully
 
@@ -28,4 +31,4 @@ Cataract Gorge and the Launceston streets beside it, a kilometre round, built in
 
 ## Make your own
 
-Open [app.plotlay.io/?start=place](https://app.plotlay.io/?start=place), pick a place and a radius, build it, then Export > 3D Tiles, City GLB or GeoJSON in the 3D view.
+Open [app.plotlay.io/?start=place](https://app.plotlay.io/?start=place), pick a place and a radius, build it. To fly a route: close the 3D view, draw a line with the Line tool and drop a pin at each end, then open 3D and press Fly along. Export > 3D Tiles, City GLB or GeoJSON in the 3D view.
