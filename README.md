@@ -4,7 +4,7 @@ Cataract Gorge and the Launceston streets beside it, a kilometre round, built in
 
 ![Looking up Cataract Gorge in Plotlay's 3D view](visuals/hero_16x9.jpg)
 
-**1,564 buildings and 3,105 trees on the shape of the ground, built in 1.4 s** (median of 5 runs on the live app, 1.3 to 1.5 s).
+**1,564 buildings and 3,105 trees on the shape of the ground, built in 1.5 s** (median of 7 runs on the live app, 1.4 to 1.7 s).
 
 [![Open in Plotlay](https://img.shields.io/badge/Open_in-Plotlay-1d4f91)](https://app.plotlay.io/?example=launceston-gorge-3d&as=client)
 
