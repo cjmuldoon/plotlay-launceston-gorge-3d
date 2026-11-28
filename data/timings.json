@@ -1,0 +1,26 @@
+{
+  "app": "https://app.plotlay.io",
+  "place": {
+    "centre": [
+      -41.4412,
+      147.1262
+    ],
+    "radius": 1000,
+    "look": "aerial",
+    "name": "Cataract Gorge, Launceston"
+  },
+  "measured": "2026-11-28",
+  "browser": "Chromium (Playwright), Mac, fresh page each run, no service worker",
+  "runs_seconds": [
+    1.5,
+    1.3,
+    1.5,
+    1.4,
+    1.4
+  ],
+  "median_seconds": 1.4,
+  "buildings": 1564,
+  "trees": 3105,
+  "heights_estimated": 1542,
+  "terrain": "Geoscience Australia 5 m LiDAR DEM via Mapterhorn (Plotlay tiles)"
+}
