@@ -1,6 +1,6 @@
 # Cataract Gorge in 3D
 
-Cataract Gorge and the Launceston streets beside it, a kilometre round, built in 3D from open data in [Plotlay](https://www.getplotlay.com)'s Any place in 3D, and exported as GeoJSON, GLB and 3D Tiles. **Live version, with the fly-over:** [getplotlay.com/showcase/launceston-gorge-3d](https://www.getplotlay.com/showcase/launceston-gorge-3d/)
+Cataract Gorge and the Launceston streets beside it, a kilometre round, built in 3D from open data in [Plotlay](https://www.getplotlay.com)'s Any place in 3D, and exported as GeoJSON, GLB and 3D Tiles. **Live version, with the flight up the gorge:** [getplotlay.com/showcase/launceston-gorge-3d](https://www.getplotlay.com/showcase/launceston-gorge-3d/)
 
 ![Looking up Cataract Gorge in Plotlay's 3D view](visuals/hero_16x9.jpg)
 
@@ -16,7 +16,7 @@ Cataract Gorge and the Launceston streets beside it, a kilometre round, built in
 | [`data/Cataract-Gorge-Launceston-city.glb`](data/Cataract-Gorge-Launceston-city.glb) | One glTF binary model: buildings with windows, trees and the ground (17.9 MB) |
 | [`data/Cataract-Gorge-Launceston-3d-tiles.zip`](data/Cataract-Gorge-Launceston-3d-tiles.zip) | A 3D Tiles 1.1 tileset placed on the earth (unzip, open `tileset.json` in CesiumJS, ArcGIS or Unreal) (42.8 MB) |
 | [`data/timings.json`](data/timings.json) | The build times measured on the live app |
-| [`visuals/`](visuals) | The picture above, the place in four looks, and the fly-over |
+| [`visuals/`](visuals) | The picture above, the place in four looks, and Fly along up the South Esk into the gorge (`flight_16x9.mp4`) |
 
 ## Read it carefully
 
