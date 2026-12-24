@@ -8,11 +8,10 @@ DATA (data/)
 VISUALS (visuals/)
   Produced Works, licensed under Creative Commons Attribution 4.0 International. Keep this credit with them:
   "Plotlay (getplotlay.com). Buildings and trees: (c) OpenStreetMap contributors, ODbL. Ground: (c) Commonwealth of
-  Australia (Geoscience Australia), CC BY 4.0, via Mapterhorn. Aerial photo: Esri World Imagery."
+  Australia (Geoscience Australia), CC BY 4.0, via Mapterhorn."
 
 UPSTREAM SOURCES
   OpenStreetMap: (c) OpenStreetMap contributors, Open Database Licence 1.0, https://www.openstreetmap.org/copyright,
     through Protomaps tiles.
   Ground heights: (c) Commonwealth of Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, and other open terrain
     models, via Mapterhorn (https://mapterhorn.com/attribution).
-  The aerial photo is shown in the pictures only; it is not in the data files.
